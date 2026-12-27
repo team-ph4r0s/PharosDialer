@@ -1,0 +1,342 @@
+<resources>
+    <string name="app_name">PharosDialer</string>
+    <string name="edition_offline">Офлайн-версия</string>
+    <string name="edition_standard">Стандартная версия</string>
+
+    <!-- Вкладки -->
+    <string name="tab_keypad">Набор</string>
+    <string name="tab_recents">Журнал</string>
+    <string name="tab_recordings">Записи</string>
+    <string name="tab_settings">Настройки</string>
+
+    <!-- Действия -->
+    <string name="action_call">Позвонить</string>
+    <string name="action_message">Сообщение</string>
+    <string name="action_add_contact">Добавить контакт</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_clear">Очистить</string>
+    <string name="permission_grant_action">Разрешить доступ</string>
+    <string name="search_clear">Очистить поиск</string>
+
+    <!-- Клавиатура -->
+    <string name="keypad_backspace">Удалить цифру</string>
+    <string name="keypad_clear">Очистить номер</string>
+    <string name="keypad_speed_dial">Быстрый набор</string>
+    <string name="keypad_sim_label">SIM %1$s</string>
+    <string name="keypad_no_matches">Подходящих контактов нет</string>
+    <string name="keypad_dial_hint">Введите номер или имя (T9)</string>
+    <string name="dialer_set_default">По умолчанию</string>
+    <string name="dialer_is_default">Телефон по умолчанию</string>
+
+    <!-- Журнал вызовов и фильтры -->
+    <string name="recents_permission_title">Доступ к журналу вызовов</string>
+    <string name="recents_permission_desc">Разрешите доступ, чтобы просматривать недавние вызовы, фильтровать пропущенные и перезванивать прямо с устройства.</string>
+    <string name="recents_search_hint">Поиск в журнале</string>
+    <string name="recents_empty_title">Вызовов пока нет</string>
+    <string name="recents_empty_desc">Здесь появятся входящие, исходящие и пропущенные вызовы.</string>
+    <string name="recents_no_results_title">Ничего не найдено</string>
+    <string name="recents_no_results_desc">Попробуйте изменить запрос или сбросить активный фильтр.</string>
+    <string name="recents_reset_filters">Сбросить фильтры</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_missed">Пропущенные</string>
+    <string name="filter_incoming">Входящие</string>
+    <string name="filter_outgoing">Исходящие</string>
+    <string name="filter_recorded">С записью</string>
+    <string name="recents_unknown">Неизвестный номер</string>
+    <string name="recents_block_number">Заблокировать номер</string>
+    <string name="recents_delete_entry">Удалить из журнала</string>
+    <string name="recents_open_recording">Открыть запись</string>
+    <string name="recents_call_with_sim">Позвонить с %1$s</string>
+
+    <!-- Быстрый набор -->
+    <string name="speed_dial_title">Быстрый набор</string>
+    <string name="speed_dial_empty_slot">Пусто</string>
+    <string name="speed_dial_slot_label">Клавиша %1$d</string>
+    <string name="speed_dial_number_label">Номер телефона</string>
+    <string name="speed_dial_name_label">Имя контакта</string>
+    <string name="speed_dial_pick_contact">Выбрать контакт</string>
+
+    <!-- Настройки -->
+    <string name="settings_appearance">Оформление</string>
+    <string name="settings_theme_mode">Тема</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_dynamic_color">Динамические цвета</string>
+    <string name="settings_haptics">Тактильный отклик</string>
+    <string name="settings_default_dialer">Телефон по умолчанию</string>
+    <string name="settings_support_link">Поддержать Pharos Team</string>
+    <string name="settings_support_desc">Помогите развивать приватные приложения без рекламы.</string>
+    <string name="settings_version_row">Версия</string>
+    <string name="settings_edition_row">Редакция</string>
+
+    <!-- Уведомления -->
+    <string name="number_blocked_message">Номер добавлен в чёрный список</string>
+    <string name="settings_blocklist_desc">Заблокированные номера, маски и скрытые вызовы</string>
+    <string name="blocklist_exported">Правила фильтрации экспортированы</string>
+    <string name="blocklist_imported">Правила фильтрации импортированы</string>
+
+    <!-- Экран вызова -->
+    <string name="incall_action_answer">Ответить</string>
+    <string name="incall_action_audio">Аудио</string>
+    <string name="incall_action_decline">Отклонить</string>
+    <string name="incall_action_end_call">Завершить</string>
+    <string name="incall_action_hold">Удержать</string>
+    <string name="incall_action_keypad">Клавиши</string>
+    <string name="incall_action_mute">Микрофон</string>
+    <string name="incall_action_record">Запись</string>
+    <string name="incall_action_resume">Продолжить</string>
+    <string name="incall_action_stop_recording">Остановить запись</string>
+    <string name="incall_recording_active">Идёт запись</string>
+    <string name="incall_status_conference">Конференция</string>
+    <string name="incall_status_connecting">Соединение…</string>
+    <string name="incall_status_dialing">Вызов…</string>
+    <string name="incall_status_ended">Вызов завершён</string>
+    <string name="incall_status_ending">Завершение…</string>
+    <string name="incall_status_incoming">Входящий вызов</string>
+
+    <!-- Уведомления вызова и оверлеи -->
+    <string name="call_action_answer">Ответить</string>
+    <string name="call_action_decline">Отклонить</string>
+    <string name="call_action_hangup">Сбросить</string>
+    <string name="call_action_mute">Откл. микрофон</string>
+    <string name="call_action_unmute">Включить микрофон</string>
+    <string name="call_notif_channel_incoming_desc">Оповещения о входящих вызовах</string>
+    <string name="call_notif_channel_incoming_name">Входящие вызовы</string>
+    <string name="call_notif_channel_ongoing_desc">Управление активными и удерживаемыми вызовами</string>
+    <string name="call_notif_channel_ongoing_name">Текущие вызовы</string>
+    <string name="call_notif_incoming">Входящий вызов</string>
+    <string name="call_notif_ongoing">Текущий вызов</string>
+    <string name="call_status_dialing">Вызов…</string>
+    <string name="call_status_holding">На удержании</string>
+    <string name="incall_action_merge">Объединить</string>
+    <string name="incall_action_swap">Переключить</string>
+    <string name="incall_audio_bluetooth">Bluetooth</string>
+    <string name="incall_audio_earpiece">Разговорный динамик</string>
+    <string name="incall_audio_route_title">Вывод звука</string>
+    <string name="incall_audio_speaker">Громкая связь</string>
+    <string name="incall_audio_wired_headset">Проводная гарнитура</string>
+    <string name="incall_conference_other_call">Другой вызов</string>
+    <string name="incall_dtmf_hint">Нажмите клавиши для ввода тонов</string>
+    <string name="incall_keypad_title">Клавиатура</string>
+
+    <!-- Чёрный список и фильтрация -->
+    <string name="blocklist_title">Чёрный список и фильтр</string>
+    <string name="blocklist_back">Назад</string>
+    <string name="blocklist_more_actions">Другие действия</string>
+    <string name="blocklist_import_rules">Импортировать правила</string>
+    <string name="blocklist_export_rules">Экспортировать правила</string>
+    <string name="blocklist_section_screening">Фильтрация вызовов</string>
+    <string name="blocklist_block_hidden">Блокировать скрытые номера</string>
+    <string name="blocklist_block_hidden_desc">Автоматически отклонять скрытые и неопределённые номера</string>
+    <string name="blocklist_section_tester">Проверка правила</string>
+    <string name="blocklist_tester_label">Проверить номер</string>
+    <string name="blocklist_tester_placeholder">+7 900 123-45-67</string>
+    <string name="blocklist_test_blocked_hidden">Заблокирован как скрытый номер</string>
+    <string name="blocklist_test_blocked_rule">Заблокирован правилом: %1$s</string>
+    <string name="blocklist_test_allowed_rule">Разрешён правилом: %1$s</string>
+    <string name="blocklist_test_not_blocked">Не блокируется ни одним правилом</string>
+    <string name="blocklist_section_blocked">Заблокированные</string>
+    <string name="blocklist_section_allowed">Разрешённые исключения</string>
+    <string name="blocklist_match_exact">Точный</string>
+    <string name="blocklist_match_prefix">Префикс</string>
+    <string name="blocklist_match_mask">Маска</string>
+    <string name="blocklist_delete_rule">Удалить правило</string>
+    <string name="blocklist_empty_title">Правил фильтрации пока нет</string>
+    <string name="blocklist_empty_desc">Добавьте номера, префиксы или маски, чтобы блокировать нежелательные вызовы или разрешать доверенные.</string>
+    <string name="blocklist_add_rule">Добавить правило</string>
+    <string name="blocklist_dialog_pattern_label">Номер или шаблон</string>
+    <string name="blocklist_dialog_match_type">Тип совпадения</string>
+    <string name="blocklist_dialog_hint_exact">Совпадение с точным номером телефона</string>
+    <string name="blocklist_dialog_hint_prefix">Совпадение по начальным цифрам номера</string>
+    <string name="blocklist_dialog_hint_mask">Используйте * для любых цифр и ? для одной цифры</string>
+    <string name="blocklist_dialog_label_field">Метка (необязательно)</string>
+    <string name="blocklist_dialog_allowlist">Разрешить как исключение</string>
+    <string name="blocklist_dialog_allowlist_desc">Всегда пропускать такие вызовы в обход правил блокировки</string>
+
+    <!-- Записи -->
+    <string name="recordings_empty_title">Записей пока нет</string>
+    <string name="recordings_empty_desc">Здесь появятся зашифрованные записи разговоров, сохранённые на устройстве.</string>
+    <string name="recordings_open_diagnostic">Проверка звука</string>
+    <string name="recordings_search_hint">Поиск по записям</string>
+    <string name="recordings_no_results_title">Записи не найдены</string>
+    <string name="recordings_no_results_desc">Попробуйте другой запрос или сбросьте активные фильтры.</string>
+    <string name="recordings_reset_filters">Сбросить фильтры</string>
+    <string name="recordings_filter_starred">Избранные</string>
+    <string name="recordings_filter_with_notes">С заметками</string>
+    <string name="recordings_sort_cd">Сортировка записей</string>
+    <string name="recordings_sort_newest">Сначала новые</string>
+    <string name="recordings_sort_longest">По длительности</string>
+    <string name="recordings_sort_largest">По размеру</string>
+    <string name="recordings_encrypted_cd">Зашифровано локально</string>
+    <string name="recordings_storage_summary">Записей: %1$d · %2$s</string>
+    <string name="recordings_star">В избранное</string>
+    <string name="recordings_unstar">Убрать из избранного</string>
+    <string name="recordings_delete_action">Удалить запись</string>
+    <string name="recordings_delete_dialog_title">Удалить запись?</string>
+    <string name="recordings_delete_dialog_desc">Удалить зашифрованную запись разговора с %1$s? Действие нельзя отменить.</string>
+    <string name="recordings_delete_confirm">Удалить</string>
+
+    <!-- Плеер записей -->
+    <string name="recording_player_decrypt_error_title">Не удалось расшифровать запись</string>
+    <string name="recording_player_decrypt_error_desc">Файл может быть повреждён или ключ устройства недоступен.</string>
+    <string name="recording_player_decrypting">Расшифровка записи…</string>
+    <string name="recording_player_delete">Удалить</string>
+    <string name="recording_player_delete_confirm_title">Удалить запись?</string>
+    <string name="recording_player_delete_confirm_desc">Зашифрованный файл будет перезаписан и удалён с устройства без возможности восстановления.</string>
+    <string name="recording_player_direction_call">Вызов</string>
+    <string name="recording_player_direction_incoming">Входящий</string>
+    <string name="recording_player_direction_outgoing">Исходящий</string>
+    <string name="recording_player_forward_10">Вперёд на 10 секунд</string>
+    <string name="recording_player_note_label">Заметка</string>
+    <string name="recording_player_note_placeholder">Добавьте заметку к разговору</string>
+    <string name="recording_player_note_saved">Сохранено</string>
+    <string name="recording_player_pause">Пауза</string>
+    <string name="recording_player_play">Воспроизвести</string>
+    <string name="recording_player_playback_error">Не удалось воспроизвести аудиофайл.</string>
+    <string name="recording_player_retry">Повторить</string>
+    <string name="recording_player_rewind_10">Назад на 10 секунд</string>
+    <string name="recording_player_share">Поделиться</string>
+    <string name="recording_player_share_chooser">Поделиться записью</string>
+    <string name="recording_player_share_error">Не удалось поделиться записью.</string>
+    <string name="recording_player_speed_label">Скорость воспроизведения</string>
+    <string name="recording_player_speed_value">%1$s×</string>
+    <string name="recording_player_star">В избранное</string>
+    <string name="recording_player_unstar">Убрать из избранного</string>
+    <string name="recording_player_waveform_desc">Шкала прокрутки записи</string>
+
+    <!-- Диагностика записи -->
+    <string name="rec_diag_title">Запись и диагностика</string>
+    <string name="rec_diag_back">Назад</string>
+    <string name="rec_diag_section_capabilities">Доступность режимов</string>
+    <string name="rec_diag_capabilities_footer">Android ограничивает прямую запись линии на большинстве устройств без root. Проверьте источники микрофона ниже перед включением автозаписи.</string>
+    <string name="rec_diag_tier1_title">Стандартный микрофон</string>
+    <string name="rec_diag_tier1_ready">Доступ к микрофону разрешён</string>
+    <string name="rec_diag_tier1_permission_needed">Нажмите, чтобы разрешить доступ к микрофону</string>
+    <string name="rec_diag_tier2_title">Мост Shizuku</string>
+    <string name="rec_diag_tier2_authorized">Авторизован и готов</string>
+    <string name="rec_diag_tier2_installed_no_bridge">Приложение Shizuku установлено, но его служба ещё не запущена. Обычная запись без root работает.</string>
+    <string name="rec_diag_tier2_not_installed">Не установлен (необязательный помощник). Обычная запись без root работает.</string>
+    <string name="rec_diag_tier3_title">Запись линии через root</string>
+    <string name="rec_diag_tier3_granted">Разрешение на захват выдано</string>
+    <string name="rec_diag_tier3_su_present_no_grant">Root найден, разрешение на захват отсутствует</string>
+    <string name="rec_diag_tier3_unavailable">Недоступно на этом устройстве</string>
+    <string name="rec_diag_status_ready">Готово</string>
+    <string name="rec_diag_status_permission">Доступ</string>
+    <string name="rec_diag_status_limited">Ограничено</string>
+    <string name="rec_diag_status_no_grant">Нет прав</string>
+    <string name="rec_diag_status_unavailable">Недоступно</string>
+    <string name="rec_diag_section_probe">Проверка источников звука</string>
+    <string name="rec_diag_probe_desc">Выполняет 10-секундную проверку трёх аудиоисточников Android и измеряет реальный уровень сигнала.</string>
+    <string name="rec_diag_probe_footer">Результаты отражают реальный вход микрофона на устройстве. Во время проверки аудио не сохраняется.</string>
+    <string name="rec_diag_probe_active_source">Проверка: %1$s…</string>
+    <string name="rec_diag_probe_remaining">Осталось %1$.1f с</string>
+    <string name="rec_diag_probe_hint_speak">Говорите обычным голосом рядом с микрофоном, пока измеряется уровень.</string>
+    <string name="rec_diag_probe_permission_denied">Для проверки звука требуется разрешение на использование микрофона.</string>
+    <string name="rec_diag_probe_run">Запустить 10-секундную проверку</string>
+    <string name="rec_diag_probe_stop">Остановить проверку</string>
+    <string name="rec_diag_probe_status_idle">Ожидание</string>
+    <string name="rec_diag_probe_status_testing">Проверка</string>
+    <string name="rec_diag_probe_status_done">Готово</string>
+    <string name="rec_diag_probe_status_silent">Тишина</string>
+    <string name="rec_diag_probe_status_unavailable">Недоступно</string>
+    <string name="rec_diag_probe_status_error">Ошибка</string>
+    <string name="rec_diag_probe_status_cancelled">Отменено</string>
+    <string name="rec_diag_probe_metrics">RMS %1$s · Пик %2$s</string>
+    <string name="rec_diag_probe_no_samples">Нет полученных данных</string>
+    <string name="rec_diag_probe_no_signal_yet">Ещё не измерялось</string>
+    <string name="rec_diag_source_voice_comm">Голосовая связь</string>
+    <string name="rec_diag_source_voice_rec">Распознавание речи</string>
+    <string name="rec_diag_source_mic">Микрофон</string>
+    <string name="rec_diag_section_engine">Движок и формат</string>
+    <string name="rec_diag_preferred_tier_label">Предпочтительный режим</string>
+    <string name="rec_diag_tier_short_1">Обычный</string>
+    <string name="rec_diag_tier_short_2">Shizuku</string>
+    <string name="rec_diag_tier_short_3">Root</string>
+    <string name="rec_diag_tier_fallback_note">Выбранный режим недоступен на этом устройстве. Используется %1$s.</string>
+    <string name="rec_diag_tier_restricted_note">Привилегированные режимы недоступны без соответствующего разрешения.</string>
+    <string name="rec_diag_format_label">Формат записи</string>
+    <string name="rec_diag_format_m4a">M4A</string>
+    <string name="rec_diag_format_opus">Opus</string>
+    <string name="rec_diag_format_wav">WAV</string>
+    <string name="rec_diag_format_hint_m4a">Компактный AAC, поддерживается большинством плееров.</string>
+    <string name="rec_diag_format_hint_opus">Небольшие файлы для речи на Android 10 и выше.</string>
+    <string name="rec_diag_format_hint_wav">Несжатый звук PCM: максимальное качество, больший размер.</string>
+    <string name="rec_diag_format_opus_fallback_note">На этой версии Android используется M4A, если кодирование Opus недоступно.</string>
+    <string name="rec_diag_section_capture">Параметры захвата</string>
+    <string name="rec_diag_speakerphone_title">Громкая связь при записи</string>
+    <string name="rec_diag_speakerphone_desc">Включать громкую связь во время обычной записи, чтобы лучше было слышно собеседника.</string>
+    <string name="rec_diag_compliance_tone_title">Сигнал начала записи</string>
+    <string name="rec_diag_compliance_tone_desc">Воспроизводить короткий звуковой сигнал при старте записи.</string>
+    <string name="rec_diag_section_auto_record">Автоматическая запись</string>
+    <string name="rec_diag_auto_off">Выкл.</string>
+    <string name="rec_diag_auto_off_desc">Записывать только при нажатии кнопки записи во время вызова.</string>
+    <string name="rec_diag_auto_all">Все вызовы</string>
+    <string name="rec_diag_auto_all_desc">Автоматически записывать входящие и исходящие вызовы.</string>
+    <string name="rec_diag_auto_unknown">Только неизвестные номера</string>
+    <string name="rec_diag_auto_unknown_desc">Записывать звонки от номеров, которых нет в контактах.</string>
+    <string name="rec_diag_auto_allowlist">Только разрешённые</string>
+    <string name="rec_diag_auto_allowlist_desc">Записывать только номера из списка разрешённых.</string>
+    <string name="rec_diag_auto_except_denylist">Кроме исключений</string>
+    <string name="rec_diag_auto_except_denylist_desc">Записывать все вызовы, кроме исключённых номеров.</string>
+    <string name="rec_diag_section_retention">Хранение записей</string>
+    <string name="rec_diag_retention_forever">Хранить бессрочно</string>
+    <string name="rec_diag_retention_30_days">30 дней</string>
+    <string name="rec_diag_retention_90_days">90 дней</string>
+    <string name="rec_diag_retention_180_days">180 дней</string>
+
+    <!-- Сводка режима записи -->
+    <string name="recording_mode_off">Вручную</string>
+    <string name="recording_mode_all">Все вызовы</string>
+    <string name="recording_mode_unknown">Неизвестные</string>
+    <string name="recording_mode_allowlist">По списку</string>
+    <string name="recording_mode_except_denylist">Кроме исключений</string>
+
+    <!-- Дополнительные настройки -->
+    <string name="settings_phone_sim_section">Телефон и SIM</string>
+    <string name="settings_default_dialer_prompt">Назначьте PharosDialer телефоном по умолчанию</string>
+    <string name="settings_default_sim">SIM по умолчанию</string>
+    <string name="settings_speed_dial_desc">Назначить контакты на клавиши 1–9</string>
+    <string name="settings_speed_dial_count">%1$d/%2$d</string>
+    <string name="settings_recording_section">Запись разговоров</string>
+    <string name="settings_recording_diagnostic">Запись и диагностика</string>
+    <string name="settings_recording_summary">%1$s · %2$s</string>
+    <string name="settings_sync_privacy_section">Синхронизация и приватность</string>
+    <string name="settings_cloud_sync">Шифрованная синхронизация</string>
+    <string name="settings_cloud_sync_desc">Копии быстрого набора и правил фильтрации в папке или облаке</string>
+    <string name="settings_audit_log">Журнал сети</string>
+    <string name="settings_audit_log_desc">Просмотр исходящих запросов без токенов и содержимого</string>
+    <string name="settings_project_support_section">Проект и поддержка</string>
+    <string name="settings_about_license">О проекте и лицензия</string>
+    <string name="settings_about_license_desc">Сведения о приложении, приватность и условия лицензии</string>
+
+    <!-- Баннер поддержки -->
+    <string name="support_banner_title">Поддержать Pharos Team</string>
+    <string name="support_banner_body">PharosDialer остаётся бесплатным, приватным и без рекламы. Если приложение полезно каждый день, можно поддержать его развитие.</string>
+    <string name="support_banner_cta">Поддержать</string>
+    <string name="support_banner_dismiss_forever">Больше не показывать</string>
+
+    <!-- Уведомления интеграции -->
+    <string name="oauth_not_configured">Вход в облако не подключён. Используйте локальную зашифрованную копию или синхронизацию через папку.</string>
+    <string name="saf_folder_saved">Папка для шифрованной синхронизации сохранена</string>
+    <string name="sync_completed">Шифрованная синхронизация завершена</string>
+    <string name="sync_failed">Не удалось выполнить синхронизацию</string>
+    <string name="recording_note_saved">Заметка к записи сохранена</string>
+    <string name="recording_deleted">Запись удалена</string>
+
+    <!-- Правовое предупреждение о записи и разрешения -->
+    <string name="rec_legal_warning_title">Правовое предупреждение о записи разговоров</string>
+    <string name="rec_legal_warning_summary">Во многих странах и регионах запись звонков без предупреждения и согласия всех участников незаконна. Дальнейшее использование — строго на ваш страх и риск.</string>
+    <string name="rec_legal_warning_body">Перед включением записи проверьте законы, действующие для вас и вашего собеседника. В странах со строгими правилами приватности или требованием согласия всех сторон (например, Германия — StGB §201, страны ЕС — GDPR, ряд штатов США) скрытая запись разговора может быть незаконной и повлечь гражданскую или уголовную ответственность.\n\nВ PharosDialer запись по умолчанию выключена, а файлы шифруются и хранятся только на устройстве. Включение и дальнейшее использование записи полностью на вашей ответственности и на ваш страх и риск.</string>
+    <string name="rec_legal_confirm">Понимаю, продолжить на свой риск</string>
+    <string name="rec_legal_cancel">Отмена</string>
+    <string name="in_call_mic_permission_denied">Для записи разговоров требуется разрешение на микрофон.</string>
+    <string name="in_call_mic_permission_settings">Доступ к микрофону запрещён. Разрешите его в настройках приложения, чтобы записывать вызовы.</string>
+
+    <!-- Уведомления о связанных приложениях -->
+    <string name="interop_app_missing_contacts">Установите Pharos Contacts, чтобы открывать и сохранять контакты</string>
+    <string name="interop_app_missing_calendar">Установите Pharos Calendar, чтобы создавать события</string>
+</resources>
