@@ -1,0 +1,316 @@
+<resources>
+    <string name="app_name">PharosDialer</string>
+    <string name="launcher_name">PDialer</string>
+    <string name="edition_offline">Offline edition</string>
+    <string name="edition_standard">Standard edition</string>
+
+    <!-- Navigation tabs -->
+    <string name="tab_keypad">Keypad</string>
+    <string name="tab_recents">Recents</string>
+    <string name="tab_recordings">Recordings</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Actions -->
+    <string name="action_call">Call</string>
+    <string name="action_message">Message</string>
+    <string name="action_add_contact">Add contact</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_save">Save</string>
+    <string name="action_clear">Clear</string>
+    <string name="permission_grant_action">Allow access</string>
+    <string name="search_clear">Clear search</string>
+
+    <!-- Keypad -->
+    <string name="keypad_backspace">Delete digit</string>
+    <string name="keypad_clear">Clear number</string>
+    <string name="keypad_speed_dial">Speed dial</string>
+    <string name="keypad_sim_label">SIM %1$s</string>
+    <string name="keypad_no_matches">No matching contacts</string>
+    <string name="keypad_dial_hint">Enter a number or name</string>
+    <string name="dialer_is_default">Default phone app</string>
+
+    <!-- Recents and filters -->
+    <string name="recents_permission_title">Access to call log</string>
+    <string name="recents_permission_desc">Allow access to view recent calls, filter missed calls, and call back directly from this device.</string>
+    <string name="recents_search_hint">Search calls</string>
+    <string name="recents_empty_title">No recent calls</string>
+    <string name="recents_empty_desc">Your incoming, outgoing, and missed calls will appear here.</string>
+    <string name="recents_no_results_title">No matching calls</string>
+    <string name="recents_no_results_desc">Try a different search query or reset the active filter.</string>
+    <string name="recents_reset_filters">Reset filters</string>
+    <string name="filter_all">All</string>
+    <string name="filter_missed">Missed</string>
+    <string name="filter_incoming">Incoming</string>
+    <string name="filter_outgoing">Outgoing</string>
+    <string name="filter_recorded">Recorded</string>
+    <string name="recents_unknown">Unknown number</string>
+    <string name="recents_block_number">Block number</string>
+    <string name="recents_delete_entry">Delete from history</string>
+    <string name="recents_open_recording">Open recording</string>
+    <string name="recents_call_with_sim">Call with %1$s</string>
+
+    <!-- Speed dial -->
+    <string name="speed_dial_title">Speed dial</string>
+    <string name="speed_dial_empty_slot">Empty</string>
+    <string name="speed_dial_slot_label">Key %1$d</string>
+    <string name="speed_dial_number_label">Phone number</string>
+    <string name="speed_dial_name_label">Contact name</string>
+    <string name="speed_dial_pick_contact">Pick a contact</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_mode">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_dynamic_color">Dynamic colors</string>
+    <string name="settings_haptics">Haptic feedback</string>
+    <string name="settings_default_dialer">Default phone app</string>
+    <string name="settings_support_link">Support Pharos Team</string>
+    <string name="settings_support_desc">Help keep private, ad-free apps maintained.</string>
+
+    <!-- Feedback -->
+    <string name="number_blocked_message">Number added to blocklist</string>
+    <string name="settings_blocklist_desc">Manage blocked numbers, masks, and hidden callers</string>
+    <string name="blocklist_exported">Blocklist rules exported</string>
+    <string name="blocklist_imported">Blocklist rules imported</string>
+
+    <!-- In-call screen -->
+    <string name="incall_action_answer">Answer</string>
+    <string name="incall_action_audio">Audio</string>
+    <string name="incall_action_decline">Decline</string>
+    <string name="incall_action_end_call">End call</string>
+    <string name="incall_action_hold">Hold</string>
+    <string name="incall_action_keypad">Keypad</string>
+    <string name="incall_action_mute">Mute</string>
+    <string name="incall_action_record">Record</string>
+    <string name="incall_action_resume">Resume</string>
+    <string name="incall_action_stop_recording">Stop recording</string>
+    <string name="incall_recording_active">Recording</string>
+    <string name="incall_status_conference">Conference call</string>
+    <string name="incall_status_connecting">Connecting…</string>
+    <string name="incall_status_dialing">Calling…</string>
+    <string name="incall_status_ended">Call ended</string>
+    <string name="incall_status_ending">Ending call…</string>
+    <string name="incall_status_incoming">Incoming call</string>
+
+    <!-- Call notifications and overlays -->
+    <string name="call_action_answer">Answer</string>
+    <string name="call_action_decline">Decline</string>
+    <string name="call_action_hangup">Hang up</string>
+    <string name="call_action_mute">Mute</string>
+    <string name="call_action_unmute">Unmute</string>
+    <string name="call_notif_channel_incoming_desc">Alerts for incoming phone calls</string>
+    <string name="call_notif_channel_incoming_name">Incoming calls</string>
+    <string name="call_notif_channel_ongoing_desc">Controls for active and held calls</string>
+    <string name="call_notif_channel_ongoing_name">Ongoing calls</string>
+    <string name="call_notif_incoming">Incoming call</string>
+    <string name="call_notif_ongoing">Ongoing call</string>
+    <string name="call_status_dialing">Calling…</string>
+    <string name="call_status_holding">On hold</string>
+    <string name="incall_action_merge">Merge</string>
+    <string name="incall_action_swap">Swap</string>
+    <string name="incall_audio_bluetooth">Bluetooth</string>
+    <string name="incall_audio_earpiece">Earpiece</string>
+    <string name="incall_audio_route_title">Audio output</string>
+    <string name="incall_audio_speaker">Speaker</string>
+    <string name="incall_audio_wired_headset">Wired headset</string>
+    <string name="incall_conference_other_call">Other call</string>
+    <string name="incall_dtmf_hint">Tap keys to send tones</string>
+    <string name="incall_keypad_title">Keypad</string>
+
+    <!-- Blocklist and call screening -->
+    <string name="blocklist_title">Blocklist &amp; call screening</string>
+    <string name="blocklist_back">Back</string>
+    <string name="blocklist_more_actions">More actions</string>
+    <string name="blocklist_import_rules">Import rules</string>
+    <string name="blocklist_export_rules">Export rules</string>
+    <string name="blocklist_section_screening">Call screening</string>
+    <string name="blocklist_block_hidden">Block hidden numbers</string>
+    <string name="blocklist_block_hidden_desc">Reject private, restricted, and unknown caller IDs automatically</string>
+    <string name="blocklist_section_tester">Rule tester</string>
+    <string name="blocklist_tester_label">Test a phone number</string>
+    <string name="blocklist_tester_placeholder">+7 900 123-45-67</string>
+    <string name="blocklist_test_blocked_hidden">Blocked as a hidden number</string>
+    <string name="blocklist_test_blocked_rule">Blocked by rule: %1$s</string>
+    <string name="blocklist_test_allowed_rule">Allowed by rule: %1$s</string>
+    <string name="blocklist_test_not_blocked">Not blocked by any rule</string>
+    <string name="blocklist_section_blocked">Blocked rules</string>
+    <string name="blocklist_section_allowed">Allowed exceptions</string>
+    <string name="blocklist_match_exact">Exact</string>
+    <string name="blocklist_match_prefix">Prefix</string>
+    <string name="blocklist_match_mask">Mask</string>
+    <string name="blocklist_delete_rule">Delete rule</string>
+    <string name="blocklist_empty_title">No screening rules yet</string>
+    <string name="blocklist_empty_desc">Add numbers, prefixes, or wildcard masks to block spam calls or allow trusted callers.</string>
+    <string name="blocklist_add_rule">Add rule</string>
+    <string name="blocklist_dialog_pattern_label">Number or pattern</string>
+    <string name="blocklist_dialog_match_type">Match type</string>
+    <string name="blocklist_dialog_hint_exact">Matches this exact phone number</string>
+    <string name="blocklist_dialog_hint_prefix">Matches any number starting with these digits</string>
+    <string name="blocklist_dialog_hint_mask">Use * for any digits and ? for a single digit</string>
+    <string name="blocklist_dialog_label_field">Label (optional)</string>
+    <string name="blocklist_dialog_allowlist">Allow exception</string>
+    <string name="blocklist_dialog_allowlist_desc">Always let matching calls through, overriding block rules</string>
+
+    <!-- Recordings -->
+    <string name="recordings_empty_title">No recordings yet</string>
+    <string name="recordings_empty_desc">Encrypted call recordings stored on this device will appear here.</string>
+    <string name="recordings_open_diagnostic">Audio check</string>
+    <string name="recordings_search_hint">Search recordings</string>
+    <string name="recordings_no_results_title">No matching recordings</string>
+    <string name="recordings_no_results_desc">Try a different search query or reset the active filters.</string>
+    <string name="recordings_reset_filters">Reset filters</string>
+    <string name="recordings_filter_starred">Starred</string>
+    <string name="recordings_filter_with_notes">With notes</string>
+    <string name="recordings_sort_cd">Sort recordings</string>
+    <string name="recordings_encrypted_cd">Encrypted locally</string>
+    <string name="recordings_storage_summary">%1$d recordings · %2$s</string>
+    <string name="recordings_star">Star recording</string>
+    <string name="recordings_unstar">Remove star</string>
+    <string name="recordings_delete_action">Delete recording</string>
+    <string name="recordings_delete_dialog_title">Delete recording?</string>
+    <string name="recordings_delete_dialog_desc">Delete the encrypted recording with %1$s? This cannot be undone.</string>
+    <string name="recordings_delete_confirm">Delete</string>
+
+    <!-- Recording player -->
+    <string name="recording_player_decrypt_error_title">Could not decrypt recording</string>
+    <string name="recording_player_decrypt_error_desc">The encrypted file may be damaged or the device key is unavailable.</string>
+    <string name="recording_player_decrypting">Decrypting recording…</string>
+    <string name="recording_player_delete">Delete</string>
+    <string name="recording_player_delete_confirm_title">Delete recording?</string>
+    <string name="recording_player_delete_confirm_desc">This permanently wipes and deletes the encrypted recording from this device.</string>
+    <string name="recording_player_direction_call">Call</string>
+    <string name="recording_player_direction_incoming">Incoming</string>
+    <string name="recording_player_direction_outgoing">Outgoing</string>
+    <string name="recording_player_forward_10">Forward 10 seconds</string>
+    <string name="recording_player_note_label">Note</string>
+    <string name="recording_player_note_placeholder">Add a note about this call</string>
+    <string name="recording_player_note_saved">Saved</string>
+    <string name="recording_player_pause">Pause</string>
+    <string name="recording_player_play">Play</string>
+    <string name="recording_player_playback_error">Could not play this audio file.</string>
+    <string name="recording_player_retry">Retry</string>
+    <string name="recording_player_rewind_10">Rewind 10 seconds</string>
+    <string name="recording_player_share">Share</string>
+    <string name="recording_player_share_chooser">Share recording</string>
+    <string name="recording_player_share_error">Could not share recording.</string>
+    <string name="recording_player_speed_label">Playback speed</string>
+    <string name="recording_player_speed_value">%1$s×</string>
+    <string name="recording_player_star">Star recording</string>
+    <string name="recording_player_unstar">Remove star</string>
+    <string name="recording_player_waveform_desc">Audio waveform scrubber</string>
+
+    <!-- Recording diagnostic -->
+    <string name="rec_diag_title">Recording &amp; diagnostics</string>
+    <string name="rec_diag_back">Back</string>
+    <string name="rec_diag_section_capabilities">Recording modes</string>
+    <string name="rec_diag_capabilities_footer">Android restricts direct call line recording on most unrooted devices. Test your microphone sources below before relying on automatic recording.</string>
+    <string name="rec_diag_tier1_title">Standard microphone</string>
+    <string name="rec_diag_tier1_ready">Microphone permission granted</string>
+    <string name="rec_diag_tier1_permission_needed">Tap to grant microphone permission</string>
+    <string name="rec_diag_tier2_title">Shizuku bridge</string>
+    <string name="rec_diag_tier3_title">Root voice call capture</string>
+    <string name="rec_diag_status_ready">Ready</string>
+    <string name="rec_diag_status_permission">Permission</string>
+    <string name="rec_diag_section_probe">Audio source probe</string>
+    <string name="rec_diag_probe_footer">Results reflect live hardware input from this device. No audio is saved during the test.</string>
+    <string name="rec_diag_probe_remaining">%1$.1f s left</string>
+    <string name="rec_diag_probe_hint_speak">Speak normally near the microphone while levels are measured.</string>
+    <string name="rec_diag_probe_permission_denied">Microphone permission is required to run the audio probe.</string>
+    <string name="rec_diag_probe_run">Run 10-second check</string>
+    <string name="rec_diag_probe_stop">Stop check</string>
+    <string name="rec_diag_probe_status_idle">Idle</string>
+    <string name="rec_diag_probe_status_testing">Testing</string>
+    <string name="rec_diag_probe_status_done">Done</string>
+    <string name="rec_diag_probe_status_silent">Silent</string>
+    <string name="rec_diag_probe_status_unavailable">Unavailable</string>
+    <string name="rec_diag_probe_status_error">Error</string>
+    <string name="rec_diag_probe_status_cancelled">Cancelled</string>
+    <string name="rec_diag_probe_metrics">RMS %1$s · Peak %2$s</string>
+    <string name="rec_diag_probe_no_samples">No samples captured</string>
+    <string name="rec_diag_probe_no_signal_yet">Not measured yet</string>
+    <string name="rec_diag_source_voice_comm">Voice communication</string>
+    <string name="rec_diag_source_voice_rec">Voice recognition</string>
+    <string name="rec_diag_source_mic">Microphone</string>
+    <string name="rec_diag_section_engine">Mode &amp; format</string>
+    <string name="rec_diag_preferred_tier_label">Preferred mode</string>
+    <string name="rec_diag_tier_short_1">Standard</string>
+    <string name="rec_diag_tier_short_2">Shizuku</string>
+    <string name="rec_diag_tier_short_3">Root</string>
+    <string name="rec_diag_format_label">Audio format</string>
+    <string name="rec_diag_format_m4a">M4A</string>
+    <string name="rec_diag_format_opus">Opus</string>
+    <string name="rec_diag_format_wav">WAV</string>
+    <string name="rec_diag_format_hint_m4a">Compact audio format with wide player compatibility.</string>
+    <string name="rec_diag_format_hint_opus">Small speech-optimized files on Android 10 and newer.</string>
+    <string name="rec_diag_format_hint_wav">Uncompressed audio for maximum clarity and larger file sizes.</string>
+    <string name="rec_diag_format_opus_fallback_note">This Android version uses M4A when Opus encoding is unavailable.</string>
+    <string name="rec_diag_section_capture">Capture options</string>
+    <string name="rec_diag_speakerphone_title">Auto-speakerphone</string>
+    <string name="rec_diag_speakerphone_desc">Turn on speaker during standard recording so the other person is heard more clearly.</string>
+    <string name="rec_diag_compliance_tone_title">Recording notice tone</string>
+    <string name="rec_diag_compliance_tone_desc">Play a short beep when recording starts.</string>
+    <string name="rec_diag_section_auto_record">Automatic recording</string>
+    <string name="rec_diag_auto_off">Off</string>
+    <string name="rec_diag_auto_off_desc">Only record when you tap Record during a call.</string>
+    <string name="rec_diag_auto_all">All calls</string>
+    <string name="rec_diag_auto_all_desc">Record incoming and outgoing calls automatically.</string>
+    <string name="rec_diag_auto_unknown">Unknown numbers only</string>
+    <string name="rec_diag_auto_unknown_desc">Record callers that are not saved in your contacts.</string>
+    <string name="rec_diag_auto_allowlist">Allowlist only</string>
+    <string name="rec_diag_auto_allowlist_desc">Record only numbers allowed in your recording rules.</string>
+    <string name="rec_diag_auto_except_denylist">Except denylist</string>
+    <string name="rec_diag_auto_except_denylist_desc">Record all calls except excluded numbers.</string>
+    <string name="rec_diag_section_retention">Retention</string>
+    <string name="rec_diag_retention_forever">Keep forever</string>
+    <string name="rec_diag_retention_30_days">30 days</string>
+    <string name="rec_diag_retention_90_days">90 days</string>
+    <string name="rec_diag_retention_180_days">180 days</string>
+
+    <!-- Recording mode summaries -->
+    <string name="recording_mode_off">Manual only</string>
+    <string name="recording_mode_all">All calls</string>
+    <string name="recording_mode_unknown">Unknown only</string>
+    <string name="recording_mode_allowlist">Allowlist only</string>
+    <string name="recording_mode_except_denylist">Except denylist</string>
+
+    <!-- Additional dialer settings -->
+    <string name="settings_phone_sim_section">Phone &amp; SIM</string>
+    <string name="settings_default_dialer_prompt">Set PharosDialer as your default phone app</string>
+    <string name="settings_default_sim">Default SIM</string>
+    <string name="settings_speed_dial_desc">Assign quick-dial contacts to keys 1–9</string>
+    <string name="settings_speed_dial_count">%1$d/%2$d</string>
+    <string name="settings_recording_section">Call recording</string>
+    <string name="settings_recording_diagnostic">Recording &amp; diagnostics</string>
+    <string name="settings_recording_summary">%1$s · %2$s</string>
+    <string name="settings_cloud_sync">Encrypted sync &amp; backup</string>
+    <string name="settings_cloud_sync_desc">Sync speed dial and screening rules to a folder or cloud</string>
+    <string name="settings_audit_log">Network log</string>
+    <string name="settings_audit_log_desc">Review outbound requests without tokens or payloads</string>
+    <string name="settings_about_license">About &amp; license</string>
+    <string name="settings_about_license_desc">Source details, privacy guarantees, and open-source terms</string>
+
+    <!-- Integration feedback -->
+    <string name="oauth_not_configured">Cloud sign-in is not connected. Use local encrypted backup or folder sync instead.</string>
+    <string name="saf_folder_saved">Encrypted sync folder saved</string>
+    <string name="sync_completed">Encrypted sync completed</string>
+    <string name="sync_failed">Encrypted sync failed</string>
+    <string name="recording_note_saved">Recording note saved</string>
+    <string name="recording_deleted">Recording deleted</string>
+
+    <!-- Recording legal notice & permissions -->
+    <string name="rec_legal_warning_title">Call recording legal notice</string>
+    <string name="rec_legal_warning_summary">In many countries and jurisdictions, recording phone calls without the other party\'s consent or prior notice is restricted or illegal. You use call recording strictly at your own risk and responsibility.</string>
+    <string name="rec_legal_warning_body">In many countries and jurisdictions, recording phone calls without the other party\'s consent or prior notice is restricted or illegal and can carry civil or criminal penalties. Check the rules that apply to both you and the other party before recording.\n\nCall recording is turned off by default, and saved recordings stay encrypted on this device. You enable and use call recording — including test checks and automatic rules — strictly at your own risk and responsibility.</string>
+    <string name="rec_legal_confirm">Continue at my own risk</string>
+    <string name="rec_legal_cancel">Cancel</string>
+    <string name="in_call_mic_permission_denied">Microphone permission is required to record calls.</string>
+    <string name="in_call_mic_permission_settings">Microphone permission is denied. Allow it in app settings to record calls.</string>
+
+    <!-- Interop feedback -->
+    <string name="interop_app_missing_contacts">Install Pharos Contacts to open or save contacts</string>
+    <string name="interop_app_missing_calendar">Install Pharos Calendar to create events</string>
+</resources>
